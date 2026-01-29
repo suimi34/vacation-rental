@@ -63,6 +63,12 @@
   font-size: 14px;
 }
 
+.copyright {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
 .links {
   display: flex;
   gap: 20px;
