@@ -1,0 +1,39 @@
+.roomsSection {
+  padding: 60px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-gray);
+  margin-bottom: 24px;
+}
+
+.roomsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .roomsSection {
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sectionTitle {
+    font-size: 20px;
+  }
+
+  .roomsSection {
+    padding: 32px 16px;
+  }
+
+  .roomsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

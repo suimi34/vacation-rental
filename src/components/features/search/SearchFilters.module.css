@@ -1,0 +1,98 @@
+.searchFilters {
+  background: var(--white);
+  border-bottom: 1px solid var(--main-gray);
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.filtersContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.filtersMain {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.filtersSecondary {
+  display: flex;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--main-gray);
+}
+
+.filterGroup {
+  flex: 1;
+}
+
+.filterGroupSmall {
+  flex: 0 0 120px;
+}
+
+.filterGroup label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-gray);
+  margin-bottom: 4px;
+}
+
+.formControl {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--main-gray);
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.formControl:focus {
+  outline: none;
+  border-color: var(--main-green);
+}
+
+@media (max-width: 1024px) {
+  .filtersMain {
+    flex-wrap: wrap;
+  }
+
+  .filtersMain .filterGroup {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  .filtersSecondary {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .searchFilters {
+    padding: 16px 0;
+  }
+
+  .filtersContainer {
+    padding: 0 16px;
+  }
+
+  .filtersMain {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .filtersMain .filterGroup {
+    flex: 1 1 100%;
+  }
+
+  .filtersSecondary {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .filterGroupSmall {
+    flex: 1 1 100%;
+  }
+}

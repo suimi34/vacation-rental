@@ -1,0 +1,57 @@
+.roomCard {
+  display: block;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.roomCard:hover {
+  transform: translateY(-4px);
+}
+
+.roomCardImage {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.roomCardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.roomCard:hover .roomCardImage img {
+  transform: scale(1.05);
+}
+
+.roomCardInfo {
+  padding-top: 12px;
+}
+
+.roomCardType {
+  font-size: 12px;
+  color: var(--footer-gray);
+  text-transform: uppercase;
+}
+
+.roomCardTitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-gray);
+  margin: 4px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.roomCardPrice {
+  font-size: 14px;
+  color: var(--footer-gray);
+}
+
+.roomCardPrice strong {
+  color: var(--text-gray);
+  font-weight: 600;
+}
