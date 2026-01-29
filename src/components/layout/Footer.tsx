@@ -1,4 +1,5 @@
 import styles from './Footer.module.css';
+import HealthStatus from './HealthStatus';
 
 export default function Footer() {
   return (
@@ -47,7 +48,10 @@ export default function Footer() {
       </div>
       <hr className={styles.divider} />
       <div className={styles.bottom}>
-        <div>© Vacation Rental, Inc.</div>
+        <div className={styles.copyright}>
+          <span>© Vacation Rental, Inc.</span>
+          <HealthStatus />
+        </div>
         <ul className={styles.links}>
           <li>利用規約とプライバシー</li>
           <li>サイトマップ</li>
